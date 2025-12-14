@@ -1,0 +1,127 @@
+﻿# Build results
+bin/
+obj/
+out/
+publish/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+
+# User-specific files
+*.user
+*.rsuser
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+*.swp
+
+frontend/playwright-report/
+frontend/test-results/
+
+# VS Code settings
+.vscode/
+
+# Rider / JetBrains IDEs
+.idea/
+
+# NuGet Packages
+*.nupkg
+*.snupkg
+# Uncomment if you have package source in repo
+# packages/
+
+# Logs
+*.log
+logs/
+LogFiles/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+
+# Test results
+TestResult*/
+*.trx
+*.coverage
+*.coveragexml
+
+# Generated files
+GeneratedFiles/
+node_modules/
+dist/
+coverage/
+
+# ASP.NET and IIS
+*.vspscc
+*.vssscc
+.vscode/
+wwwroot/lib/
+appsettings.*.json.user
+project.lock.json
+project.fragment.lock.json
+
+# Publish profiles
+Properties/PublishProfiles/
+*.pubxml
+*.publishproj
+*.publishsettings
+
+# Configuration and secrets
+appsettings.json
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+*.key
+*.pfx
+*.pem
+*.cer
+
+# Docker
+docker-compose.override.yml
+*.pid
+*.tar
+
+# OS specific
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+Icon?
+*.stackdump
+
+# JetBrains Rider
+.idea/
+*.sln.iml
+
+# Python or Node (if you use scripts or integration)
+__pycache__/
+.env
+.env.*
+
+# Documentation and markdown files
+*.md
+*.MD
+
+#Claude
+.claude
+
+# Jupyter or ML models
+*.ipynb_checkpoints
+*.h5
+*.hdf5
+*.keras
+*.onnx
+*.pb
+*.weights
+
+# Misc
+Releases/
+dump.rdb

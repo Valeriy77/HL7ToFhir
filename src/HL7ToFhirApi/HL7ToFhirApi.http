@@ -1,0 +1,6 @@
+@HL7ToFhirApi_HostAddress = http://localhost:5212
+
+GET {{HL7ToFhirApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
